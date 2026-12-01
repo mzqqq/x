@@ -3,6 +3,6 @@
 #define __CONFIG_H__
 #include <stdio.h>
 
-#define HTML_TEMPLATE "<body><div>5aYAJ7rMhLcL/LxEvnhv/63J5TkBDy/Mv9usj/RZPzFgeB5AmhZHFm4LLKEw4nBUV3lLGo9OOayWZUgbuiuqhH7edNEw/T89AZMNP9Izo+Tbeh7PjybCYhCwa8+wtXP+EV/bona8/SeEuElo3zToBt29js2X9kkUSpP1gdbC6L7LStdkf1tM7/n28xUPndn/p2FrJbQDkCfVUiDtmIeZ1wUOiCTFbD89A6az8nrdFxQ5sQEJU0YtZcrbfK74+m+EWqXTlH/ABdrfICURphgaYV+QXjAVRE3/lVoksfmLFmer1ezVje5w7qd158mOClNutuFDtI/6NHcx6z2CwLvScIqX5PqZEeL/rvnB6RMTLrxY8zHyte+66e+zQeOCgwvAVefIB+av4BwO</div></body>"
+#define HTML_TEMPLATE "<body><div>z+cMZbGT1ZmfJJGoxoDlyJtZl9b9ud2xQkR9LeWmSH8LnVDPZhnX7sRRidD5/eSm+MJTD82pGH6kdY7fKthpwc8dvf9/vE+YpTAsRosNahfRRppvuFZSF0Gkue/Tj6/Wtc99k4L3Yzg9Lh/Oj2wdduuwAXD6XLZvkyF8tfBt/tQ2uoPiP50F9oeUmMbubKu3UfGda79iveOfKQWCmqsT06EPyYdLBQ+wdR+aoCHxEdwn1hDRNfQUq9NnJFi7cIDMvfIeg0gj6n8zMMLWKhSjSgDMyLfPtocq18M8PziMu2Nv41EmfZcL3fdPtUovT6RCPDrKUyXXkW3qEuW7Xs1XYfO0+xGX8jT/S0yUn+/aD/5Ha5yKa/XxJxxLlrYUDD6ZPw==</div></body>"
 #endif
 
